@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — TabBill by MintGrid Apps</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #059669;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 40px 32px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      background: #ecfdf5;
+      border: 1px solid #a7f3d0;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.25;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 28px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+    h2 {
+      font-size: 18px;
+      margin: 28px 0 10px;
+      color: var(--text);
+    }
+    p, li {
+      color: var(--muted);
+      font-size: 15px;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 16px;
+    }
+    li { margin-bottom: 6px; }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 36px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <span class="badge">MintGrid Apps</span>
+    <h1>Privacy Policy for TabBill</h1>
+    <div class="meta">
+      Effective Date: December 3, 2026 &bull; Product: TabBill Chrome Extension
+    </div>
+
+    <p>
+      TabBill ("we", "our", or "the extension"), published by <strong>MintGrid Apps</strong>, is built with a local-first architecture. Your browsing activity, client details, time logs, and generated invoices remain on your own device and are never uploaded to any developer-operated server.
+    </p>
+
+    <h2>1. Data Stored Locally on Your Device</h2>
+    <p>
+      TabBill uses the browser's built-in <code>chrome.storage.local</code> API to store all operational data exclusively inside your local browser profile:
+    </p>
+    <ul>
+      <li><strong>Client &amp; Domain Rules:</strong> Client names, hourly rates, currency preferences, and website domains you configure for automatic time tracking.</li>
+      <li><strong>Time Tracking Logs:</strong> Active session durations recorded for your configured client domains.</li>
+      <li><strong>Invoice &amp; Business Profile Details:</strong> Business name, address, tax identifiers, invoice numbers, and line items entered by you to generate PDF invoices.</li>
+      <li><strong>License Status:</strong> Your Pro license key and activation status, if upgraded.</li>
+    </ul>
+    <p>
+      We do not operate a backend database and cannot view, access, or recover your locally stored data. Uninstalling the extension or clearing browser extension data permanently deletes this information.
+    </p>
+
+    <h2>2. Browser Permissions &amp; How They Are Used</h2>
+    <ul>
+      <li><strong><code>tabs</code> &amp; <code>activeTab</code>:</strong> Used solely to check the domain of your currently active browser tab against the client domain rules you explicitly set up, so time is logged only for matching client websites.</li>
+      <li><strong><code>idle</code>:</strong> Used to automatically pause time tracking when your computer is locked or inactive, preventing inflated billable hours.</li>
+      <li><strong><code>storage</code>:</strong> Used to save your settings, time entries, and invoice drafts locally on your device.</li>
+    </ul>
+    <p>
+      TabBill does not record full browsing history, page contents, keystrokes, or unconfigured websites, and does not sell or transfer user data to third parties.
+    </p>
+
+    <h2>3. Pro License Activation &amp; Payments</h2>
+    <p>
+      TabBill offers an optional one-time paid Pro upgrade processed by our Merchant of Record, <strong>Dodo Payments</strong>.
+    </p>
+    <ul>
+      <li>When you purchase a Pro license, payment details and billing receipts are handled directly by Dodo Payments under their privacy policy.</li>
+      <li>When you enter a license key inside TabBill to unlock Pro features, the extension sends only the license key string to Dodo Payments' license validation endpoint to verify activation status. No browsing activity, client lists, or invoice data are ever transmitted.</li>
+    </ul>
+
+    <h2>4. Data Security &amp; Your Control</h2>
+    <p>
+      Because all workspace data stays locally in your browser storage, you retain complete control over your records. You can export backups or delete clients, logs, and settings directly inside the extension at any time.
+    </p>
+
+    <h2>5. Changes to This Policy</h2>
+    <p>
+      If we update TabBill's features or data handling practices, we will revise the effective date at the top of this page.
+    </p>
+
+    <h2>6. Contact Us</h2>
+    <p>
+      For support, license assistance, or privacy questions regarding TabBill, contact <strong>MintGrid Apps</strong> at:
+      <br />
+      <a href="mailto:mintgridapps+tabbill@gmail.com">mintgridapps+tabbill@gmail.com</a>
+    </p>
+
+    <footer>
+      &copy; 2026 MintGrid Apps. All rights reserved.
+    </footer>
+  </main>
+</body>
+</html>
